@@ -1,4 +1,4 @@
-# # Travel Tipia User Guide
+# Travel Tipia User Guide
 Travel Tipia is a platform that provides curated travel advice and a discussion board to foster community engagement. You can [visit the site here](https://pardali1.myweb.cs.uwindsor.ca/comp3340-project/public_html/index.php) and can check the [sites status here.](https://pardali1.myweb.cs.uwindsor.ca/comp3340-project/public_html/status.php)
 
 ## Navigation
