@@ -1,1 +1,2 @@
-User profile guide and account creation / login
+User profile guide and account creation / login.
+Information coming soon!
